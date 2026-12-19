@@ -1,0 +1,16 @@
+package com.dccove.backend.constant;
+
+import lombok.Getter;
+
+@Getter
+public enum DoorDashStatusEnum {
+    DASHER_CONFIRMED,
+    DASHER_ENROUTE_TO_PICKUP,
+    DASHER_CONFIRMED_PICKUP_ARRIVAL,
+    DASHER_PICKED_UP,
+    DASHER_ENROUTE_TO_DROPOFF,
+    DASHER_CONFIRMED_DROPOFF_ARRIVAL,
+    DASHER_DROPPED_OFF,
+    DELIVERY_CANCELLED,
+    DELIVERY_RETURNED,
+}
