@@ -4,6 +4,12 @@ An open-source application that helps dry-cleaning businesses bring their operat
 
 The platform integrates with **Stripe** for secure payment processing and **Uber and DoorDash APIs** to manage on-demand pickup and delivery services.
 
+## Product Screenshots
+
+![Dashboard](https://github.com/khalafvandtyler/Online-Ordering-Dry-Cleaners/blob/main/product1.png)
+
+![Dry Cleaners Public Website](https://github.com/khalafvandtyler/Online-Ordering-Dry-Cleaners/blob/main/product2.png)
+
 ## 🚀 Features
 
 - **Online Ordering:** Allow customers to place dry-cleaning orders online.
